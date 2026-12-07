@@ -1,48 +1,35 @@
-Camisetas Bomb - E-commerce de Camisetas 👕🔥
+# Camisetas Bomb — E-commerce Streetwear
 
-Este repositório contém o código-fonte do projeto Camisetas Bomb, uma plataforma de e-commerce dedicada a comercialização de vestuario.
+Aplicação web estática desenvolvida para a marca própria de vestuário **Camisetas Bomb**, com foco em vitrine de produtos, alta performance de carregamento e experiência de compra responsiva para o público streetwear.
 
+🔗 **Site ao vivo:** [camisetasbomb.com.br](https://camisetasbomb.com.br/)
 
-📌 Sobre o Projeto
+## 📌 Sobre o Projeto
 
-O objetivo deste sistema é oferecer uma experiência de compra fluida e segura, focada em camisetas de streetwear. O projeto inclui desde a vitrine de produtos até a gestão de logística e atendimento ao cliente.
+Projeto de e-commerce criado e mantido para a marca **Camisetas Bomb**, estruturando a apresentação de camisetas, especificações de tecido, guias de medidas e fluxo de navegação voltado à conversão.
 
+## 🏗️ Decisões de Arquitetura (Por que Estrutura Estática?)
 
-Destaque de Produto
+Para atender às necessidades reais da operação sem adicionar complexidade desnecessária, optei por uma **arquitetura estática (HTML5, CSS3 e JavaScript puro)** em vez de uma aplicação dinâmica tradicional dependente de back-end próprio e banco de dados:
 
-O sistema foi otimizado para a exibição e venda de modelos da marca Bomb, que produz os produtos garantindo que detalhes de tecido e tabelas de medidas sejam apresentados de forma clara ao usuário.
+- **Performance e Velocidade:** Ao eliminar requisições contínuas a APIs externas ou servidores para renderizar o catálogo, as páginas carregam de forma imediata, reduzindo a latência e melhorando a experiência mobile e o SEO.
+- **Baixa Complexidade Operacional:** A base de código é enxuta e previsível, facilitando manutenções pontuais no layout e atualizações rápidas de ofertas, preços e coleções diretamente no código.
+- **Custo de Infraestrutura Próximo de Zero:** Com hospedagem estática, o único custo recorrente da operação web é o registro do domínio, tornando o projeto financeiramente sustentável e escalável para uma marca própria.
 
+## 🚀 Funcionalidades e Implementações
 
-🚀 Funcionalidades Principais
+- **Vitrine e Categorização:** Organização de produtos (Masculino, Feminino e Promoções) com destaque para informações técnicas das peças e tabela de medidas.
+- **Interface Responsiva:** Layout adaptado para dispositivos móveis e desktops, priorizando leitura clara e navegação intuitiva.
+- **Otimização de Experiência (UX/CRO):** Estruturação visual das páginas de produto para facilitar a escolha de tamanho e o caminho até a finalização da compra.
+- **Integrações de Checkout:** Redirecionamento e integração simplificada com meio de pagamento (PagBank) sem necessidade de manter um back-end transacional próprio.
 
-Catálogo Dinâmico: Categorização por Masculino, Feminino e Promoções.
+## 🛠️ Tecnologias e Ferramentas
 
-Cálculo de Frete: Integração simplificada com serviços de entrega e rastreamento em tempo real.
+- **Front-end:** HTML5, CSS3, JavaScript (ES6+)
+- **Pagamentos & Apoio:** PagBank e ferramentas de apoio ao desenvolvimento
 
-Tabela de Medidas: Guia para auxiliar na escolha do tamanho ideal.
+## 📂 Como Visualizar Localmente
 
-Checkout Seguro: Processamento de pagamentos e conformidade com a LGPD.
-
-
-🛠️ Tecnologias para o desenvolvimento.
-
-Frontend: [HTML5, CSS3, JavaScript]
-
-Integrações: Checkout de pagamentos PagBank
-
-IA: Gemini
-
-
-🤝 Contato e Suporte
-
-Se tiver dúvidas sobre o projeto ou quiser saber mais sobre a marca:
-
-Site: camisetasbomb.com.br
-
-Email: camisetasbomb@gmail.com.br
-
-Instagram: @camisetasbomb
-
-WhatsApp: 11 99225-7582
-
-Desenvolvido por Camisetas Bomb.
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/alexsantoswork/NOME-DO-REPOSITORIO.git](https://github.com/alexsantoswork/NOME-DO-REPOSITORIO.git)
